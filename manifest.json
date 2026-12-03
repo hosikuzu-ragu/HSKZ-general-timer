@@ -5,8 +5,8 @@
         "description": "General-purpose timer",
         "uuid": "2e8fd975-40ab-473b-a4e9-76f323cc60b9",
         "version": [
-            2,
-            1,
+            3,
+            0,
             0
         ],
         "min_engine_version": [
